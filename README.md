@@ -122,3 +122,8 @@ Each move is written `P<n>-<room>`: robot number `n` enters room `<room>`. In th
 │   └── robots_movement/    # gives robots their paths, simulates laps, prints the output
 └── input                   # sample maze
 ```
+
+# Developers
+Project done by:
+- Pol Cortadellas (@polcortadellas)
+- Ana Pallarés (@pallaresrod)
