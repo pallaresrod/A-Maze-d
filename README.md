@@ -123,7 +123,7 @@ Each move is written `P<n>-<room>`: robot number `n` enters room `<room>`. In th
 └── input                   # sample maze
 ```
 
-# Developers
+## Developers
 Project done by:
-- Pol Cortadellas (@polcortadellas)
-- Ana Pallarés (@pallaresrod)
+- Pol Cortadellas [(@polcortadellas)](https://github.com/polcortadellas)
+- Ana Pallarés [(@pallaresrod)](https://github.com/pallaresrod)
